@@ -37,7 +37,7 @@ A [Homebridge](https://homebridge.io) dynamic platform plugin for **Clipsal/Schn
 ## Requirements
 
 - [Homebridge](https://homebridge.io) v1.8.0 or later (including v2.0 beta)
-- Node.js 20, 22, or 24
+- Node.js 20, 22, 24, or 26
 - A running [C-Gate](https://www.clipsal.com/products/detail?CatNo=5500CGE) server (v2.x or v3.x) accessible on the network
 - A configured C-Bus network with a C-Gate project
 
@@ -581,7 +581,7 @@ mock, because every bug they exist to catch is a socket lifecycle bug — so the
 about 30 seconds, most of it waiting out genuine reconnect backoff. See
 [`tests/README.md`](tests/README.md) for the helpers and how to check a test is load-bearing.
 
-CI runs lint, build and tests on Node 20, 22 and 24 for every push and pull request.
+CI runs lint, build and tests on Node 20, 22, 24 and 26 for every push and pull request.
 
 ### Versioning
 
